@@ -1,0 +1,71 @@
+{
+  "agent_name": "Email Summarizer Agent",
+  "agent_id": "6981a6f91232615655494357",
+  "test_message": "Please fetch and summarize my latest 3 emails from Gmail",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-02-03T07:45:16.752676",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "emails": [
+        {
+          "sender": "Vidur Rajpal <vidur@lyzr.ai>",
+          "subject": "Invitation: Architect - Stand up @ Tue Feb 3, 2026 1pm - 1:30pm (IST) (Rasswanth Shankar)",
+          "date": "2026-02-03T05:44:24Z",
+          "key_points": [
+            "You are invited to the 'Architect - Stand up' meeting.",
+            "Date and time: Tuesday Feb 3, 2026, from 1:00pm to 1:30pm (India Standard Time - Kolkata).",
+            "Join via Google Meet: https://meet.google.com/vuf-oiat-ezu.",
+            "Guests include Vidur Rajpal (organizer), Jithin (Jimmy) George, Shreehari Kulkarni, Rasswanth Shankar, Shreyas Kapale, and Pradipta Ghoshal.",
+            "Your attendance is optional.",
+            "See or respond to the event on Google Calendar."
+          ],
+          "action_items": [
+            "Optionally respond to the calendar invitation to update your RSVP.",
+            "Join the meeting if interested on Feb 3, 2026, at 1pm IST."
+          ],
+          "summary": "Vidur Rajpal has invited you and others to the 'Architect - Stand up' meeting scheduled for Feb 3, 2026, at 1:00pm IST. Attendance is optional; RSVP via Google Calendar as needed and use the provided Meet link to join."
+        },
+        {
+          "sender": "LYZR AI India Pvt <no-reply@kekamail.com>",
+          "subject": "Daily Email Digest",
+          "date": "2026-02-03T03:31:33Z",
+          "key_points": [
+            "Email titled 'Daily Digest', dated Tuesday, 3 Feb.",
+            "Addressed to Rasswanth Shankar.",
+            "Team member Umashankar is on leave from Feb 2, 2026 to Feb 3, 2026.",
+            "Suggestions to download the Keka HR mobile app for team and leave management."
+          ],
+          "action_items": [
+            "No immediate action required. Informational digest only."
+          ],
+          "summary": "This is your daily digest from Keka, noting that Umashankar is currently on leave (Feb 2-3, 2026). The email also recommends downloading the Keka HR app for easier access to HR features."
+        },
+        {
+          "sender": "abhi-bhat-lyzr <notifications@github.com>",
+          "subject": "Re: [NeuralgoLyzr/lyzr-agent] Fix: Removed hardcoded clickhouse db name for the otel traces (PR #760)",
+          "date": "2026-02-02T19:06:23Z",
+          "key_points": [
+            "Pull request #760 was successfully merged into the 'dev' branch.",
+            "The issue fixed was removing the hardcoded clickhouse db name for otel traces.",
+            "You are receiving this message because you commented on the PR.",
+            "Links provided to view on GitHub or unsubscribe from notifications."
+          ],
+          "action_items": [
+            "No further action required unless you would like to view the merged PR or unsubscribe from notifications."
+          ],
+          "summary": "PR #760 (removal of a hardcoded Clickhouse db name) has been merged into the dev branch. You were notified as a participant in the discussion. Links to the PR and subscription options are given."
+        }
+      ],
+      "total_count": 3,
+      "fetch_timestamp": "2026-02-03T05:45:00Z"
+    },
+    "metadata": {
+      "agent_name": "Email Summarizer Agent",
+      "timestamp": "2026-02-03T05:45:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"emails\": [\n      {\n        \"sender\": \"Vidur Rajpal <vidur@lyzr.ai>\",\n        \"subject\": \"Invitation: Architect - Stand up @ Tue Feb 3, 2026 1pm - 1:30pm (IST) (Rasswanth Shankar)\",\n        \"date\": \"2026-02-03T05:44:24Z\",\n        \"key_points\": [\n          \"You are invited to the 'Architect - Stand up' meeting.\",\n          \"Date and time: Tuesday Feb 3, 2026, from 1:00pm to 1:30pm (India Standard Time - Kolkata).\",\n          \"Join via Google Meet: https://meet.google.com/vuf-oiat-ezu.\",\n          \"Guests include Vidur Rajpal (organizer), Jithin (Jimmy) George, Shreehari Kulkarni, Rasswanth Shankar, Shreyas Kapale, and Pradipta Ghoshal.\",\n          \"Your attendance is optional.\",\n          \"See or respond to the event on Google Calendar.\"\n        ],\n        \"action_items\": [\n          \"Optionally respond to the calendar invitation to update your RSVP.\",\n          \"Join the meeting if interested on Feb 3, 2026, at 1pm IST.\"\n        ],\n        \"summary\": \"Vidur Rajpal has invited you and others to the 'Architect - Stand up' meeting scheduled for Feb 3, 2026, at 1:00pm IST. Attendance is optional; RSVP via Google Calendar as needed and use the provided Meet link to join.\"\n      },\n      {\n        \"sender\": \"LYZR AI India Pvt <no-reply@kekamail.com>\",\n        \"subject\": \"Daily Email Digest\",\n        \"date\": \"2026-02-03T03:31:33Z\",\n        \"key_points\": [\n          \"Email titled 'Daily Digest', dated Tuesday, 3 Feb.\",\n          \"Addressed to Rasswanth Shankar.\",\n          \"Team member Umashankar is on leave from Feb 2, 2026 to Feb 3, 2026.\",\n          \"Suggestions to download the Keka HR mobile app for team and leave management.\"\n        ],\n        \"action_items\": [\n          \"No immediate action required. Informational digest only.\"\n        ],\n        \"summary\": \"This is your daily digest from Keka, noting that Umashankar is currently on leave (Feb 2-3, 2026). The email also recommends downloading the Keka HR app for easier access to HR features.\"\n      },\n      {\n        \"sender\": \"abhi-bhat-lyzr <notifications@github.com>\",\n        \"subject\": \"Re: [NeuralgoLyzr/lyzr-agent] Fix: Removed hardcoded clickhouse db name for the otel traces (PR #760)\",\n        \"date\": \"2026-02-02T19:06:23Z\",\n        \"key_points\": [\n          \"Pull request #760 was successfully merged into the 'dev' branch.\",\n          \"The issue fixed was removing the hardcoded clickhouse db name for otel traces.\",\n          \"You are receiving this message because you commented on the PR.\",\n          \"Links provided to view on GitHub or unsubscribe from notifications.\"\n        ],\n        \"action_items\": [\n          \"No further action required unless you would like to view the merged PR or unsubscribe from notifications.\"\n        ],\n        \"summary\": \"PR #760 (removal of a hardcoded Clickhouse db name) has been merged into the dev branch. You were notified as a participant in the discussion. Links to the PR and subscription options are given.\"\n      }\n    ],\n    \"total_count\": 3,\n    \"fetch_timestamp\": \"2026-02-03T05:45:00Z\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Email Summarizer Agent\",\n    \"timestamp\": \"2026-02-03T05:45:00Z\"\n  }\n}"
+}

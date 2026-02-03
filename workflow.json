@@ -1,0 +1,68 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "User Request",
+        "nodeCategory": "input",
+        "position": { "x": 100, "y": 200 }
+      },
+      {
+        "id": "email_summarizer_agent",
+        "type": "Agent",
+        "label": "Email Summarizer Agent",
+        "nodeCategory": "agent",
+        "position": { "x": 400, "y": 200 },
+        "data": {
+          "agent_id": "6981a6f91232615655494357",
+          "agent_name": "Email Summarizer Agent",
+          "description": "Fetches the latest 3 emails from Gmail and generates concise summaries"
+        }
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Email Summaries",
+        "nodeCategory": "end",
+        "position": { "x": 700, "y": 200 }
+      }
+    ],
+    "edges": [
+      {
+        "source": "user_input",
+        "target": "email_summarizer_agent",
+        "id": "edge-1"
+      },
+      {
+        "source": "email_summarizer_agent",
+        "target": "output_node",
+        "id": "edge-2"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "6981a6f91232615655494357",
+      "name": "Email Summarizer Agent",
+      "type": "Single",
+      "description": "Fetches the latest 3 emails from Gmail and generates concise summaries highlighting key points, action items, and sender information. Maintains conversation context for follow-up queries.",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": [
+        {
+          "tool_name": "gmail",
+          "tool_source": "composio",
+          "actions": ["GMAIL_FETCH_EMAILS", "GMAIL_GET_MAIL"]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-02-03T00:00:00Z",
+    "app_name": "Email Summarizer",
+    "app_description": "Fetches and summarizes the latest 3 Gmail emails with key points and action items"
+  }
+}

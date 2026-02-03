@@ -1,0 +1,16 @@
+{
+  "workflow_created": true,
+  "agents_created": [
+    {
+      "agent_id": "6981a6f91232615655494357",
+      "agent_name": "Email Summarizer Agent",
+      "agent_type": "Single",
+      "status": "created",
+      "schema_saved": true,
+      "schema_file": "response_schemas/email_summarizer_agent_response.json"
+    }
+  ],
+  "total_agents": 1,
+  "completion_status": "complete",
+  "created_at": "2026-02-03T00:00:00Z"
+}
